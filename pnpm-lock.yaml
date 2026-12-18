@@ -176,8 +176,8 @@ importers:
         specifier: ^9.37.0
         version: 9.39.5
       '@tsconfig/node16':
-        specifier: 1.0.4
-        version: 1.0.4
+        specifier: 16.1.10
+        version: 16.1.10
       '@tsconfig/node22':
         specifier: ^22.0.2
         version: 22.0.6
@@ -989,6 +989,9 @@ packages:
 
   '@tsconfig/node16@1.0.4':
     resolution: {integrity: sha512-vxhUy4J8lyeyinH7Azl1pdd43GJhZH/tP2weN8TntQblOY+A0XbT8DJk1/oCPuOOyg/Ja757rG0CgHcWC8OfMA==}
+
+  '@tsconfig/node16@16.1.10':
+    resolution: {integrity: sha512-gC97BKqPKPeIueEiXs1xdmlPlnX5NBwf95z2VXzR7+ff4O3nakPt0yBaCiuFDNUuVnJVrDs0GEbX+lUP4iyfWQ==}
 
   '@tsconfig/node22@22.0.6':
     resolution: {integrity: sha512-/5thavHAnWDZwH2H6eEn/T8pBEBhtuKaWGMslsj82kJfvzQgOgEMK7X4goBbIUjgVtAzPTtM9Ml64LA0uxO6Iw==}
@@ -2469,6 +2472,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -4429,6 +4433,8 @@ snapshots:
   '@tsconfig/node14@1.0.3': {}
 
   '@tsconfig/node16@1.0.4': {}
+
+  '@tsconfig/node16@16.1.10': {}
 
   '@tsconfig/node22@22.0.6': {}
 
